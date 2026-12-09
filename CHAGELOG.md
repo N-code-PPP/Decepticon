@@ -15,7 +15,19 @@ Keep proposed and unmerged changes out of released sections.
 
 ## [Unreleased]
 
-- Proposed cloud environment setup manifest ([PR #1](https://github.com/N-code-PPP/Decepticon/pull/1)): add `.agents/environment.json` so cloud development sessions install `shellcheck`, `protobuf-compiler`, `libclang-dev`, Python 3.13, `pip-audit`, the locked `uv` workspace (`dev`, `lint`, `mcp`, `neo4j`, `openshell`), the pinned MITRE STIX v19.1 bundle, Node CLI and telemetry workspaces, the Go launcher binary, and locked Rust crate caches while persisting `~/.local/bin` on `PATH` and `ENTIRE_BRAIN_NO_EGRESS=1` in `~/.bashrc`. Developer environment setup only; no runtime behavior, OSS package version, or deployment change.
+- Proposed fork sync with upstream `BitterSecurity/Decepticon` `main` (`f5321cc2`, [PR #2](https://github.com/N-code-PPP/Decepticon/pull/2)): merge upstream commits `#1310`, `#1313`, `#1314`, and `#1317` into `N-code-PPP/Decepticon` while retaining `.agents/environment.json`. Fork synchronization only; no OSS release or deployment change.
+
+- Merged cloud environment setup manifest ([PR #1](https://github.com/N-code-PPP/Decepticon/pull/1)): add `.agents/environment.json` so cloud development sessions install `shellcheck`, `protobuf-compiler`, `libclang-dev`, Python 3.13, `pip-audit`, the locked `uv` workspace (`dev`, `lint`, `mcp`, `neo4j`, `openshell`), the pinned MITRE STIX v19.1 bundle, Node CLI and telemetry workspaces, the Go launcher binary, and locked Rust crate caches while persisting `~/.local/bin` on `PATH` and `ENTIRE_BRAIN_NO_EGRESS=1` in `~/.bashrc`. Developer environment setup only; no runtime behavior, OSS package version, or deployment change.
+
+- Proposed PR template clarification ([PR #1317](https://github.com/BitterSecurity/Decepticon/pull/1317)): record a focused regression check for behavior that should stay the same on both the base and proposed revisions, and disclose any unverified baseline.
+
+- Document the upcoming self-hosted web workspace, its read-only preview, and the Rust desktop app status ([PR #1313](https://github.com/BitterSecurity/Decepticon/pull/1313)).
+
+- Fix the Telemetry gateway dev-tool dependency audit by resolving patched ws under Miniflare ([PR #1314](https://github.com/BitterSecurity/Decepticon/pull/1314), [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)). No deployment or workflow-rule changes.
+
+- Skip allocating CLI and launcher runners when their paths are unchanged. Preserve the required aggregate, security checks, and all existing platform tests on relevant changes ([PR #1314](https://github.com/BitterSecurity/Decepticon/pull/1314)).
+
+- Proposed Rust search checkpoint records ([PR #1310](https://github.com/BitterSecurity/Decepticon/pull/1310), [issue #1309](https://github.com/BitterSecurity/Decepticon/issues/1309)): port the Python `SearchSession` and receipt JSON shapes, per-task event merge and review transitions, and status-ready objective selection as an unregistered pure Rust module. This does not attach artifact/search tools, change the default Python service, migrate checkpoints, or change the OSS version. [Local measurements](docs/verification/rust-search-session-core-20261208.md).
 
 - Proposed changelog status correction ([PR #1308](https://github.com/BitterSecurity/Decepticon/pull/1308)): reconcile 16 entries with their already merged pull requests. This changes release records only; it does not release a package or change runtime behavior.
 
