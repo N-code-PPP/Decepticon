@@ -15,7 +15,7 @@ Keep proposed and unmerged changes out of released sections.
 
 ## [Unreleased]
 
-- Proposed fork sync with upstream `BitterSecurity/Decepticon` `main` (`f5321cc2`): merge upstream commits `#1310`, `#1313`, `#1314`, and `#1317` into `N-code-PPP/Decepticon` while retaining `.agents/environment.json`. Fork synchronization only; no OSS release or deployment change.
+- Proposed fork sync with upstream `BitterSecurity/Decepticon` `main` (`f5321cc2`, [PR #2](https://github.com/N-code-PPP/Decepticon/pull/2)): merge upstream commits `#1310`, `#1313`, `#1314`, and `#1317` into `N-code-PPP/Decepticon` while retaining `.agents/environment.json`. Fork synchronization only; no OSS release or deployment change.
 
 - Merged cloud environment setup manifest ([PR #1](https://github.com/N-code-PPP/Decepticon/pull/1)): add `.agents/environment.json` so cloud development sessions install `shellcheck`, `protobuf-compiler`, `libclang-dev`, Python 3.13, `pip-audit`, the locked `uv` workspace (`dev`, `lint`, `mcp`, `neo4j`, `openshell`), the pinned MITRE STIX v19.1 bundle, Node CLI and telemetry workspaces, the Go launcher binary, and locked Rust crate caches while persisting `~/.local/bin` on `PATH` and `ENTIRE_BRAIN_NO_EGRESS=1` in `~/.bashrc`. Developer environment setup only; no runtime behavior, OSS package version, or deployment change.
 
