@@ -15,7 +15,7 @@ Keep proposed and unmerged changes out of released sections.
 
 ## [Unreleased]
 
-- Proposed cloud environment setup manifest: add `.agents/environment.json` so cloud development sessions install `shellcheck`, `protobuf-compiler`, `libclang-dev`, Python 3.13, `pip-audit`, the locked `uv` workspace (`dev`, `lint`, `mcp`, `neo4j`, `openshell`), the pinned MITRE STIX v19.1 bundle, Node CLI and telemetry workspaces, the Go launcher binary, and locked Rust crate caches while persisting `~/.local/bin` on `PATH` and `ENTIRE_BRAIN_NO_EGRESS=1` in `~/.bashrc`. Developer environment setup only; no runtime behavior, OSS package version, or deployment change.
+- Proposed cloud environment setup manifest ([PR #1](https://github.com/N-code-PPP/Decepticon/pull/1)): add `.agents/environment.json` so cloud development sessions install `shellcheck`, `protobuf-compiler`, `libclang-dev`, Python 3.13, `pip-audit`, the locked `uv` workspace (`dev`, `lint`, `mcp`, `neo4j`, `openshell`), the pinned MITRE STIX v19.1 bundle, Node CLI and telemetry workspaces, the Go launcher binary, and locked Rust crate caches while persisting `~/.local/bin` on `PATH` and `ENTIRE_BRAIN_NO_EGRESS=1` in `~/.bashrc`. Developer environment setup only; no runtime behavior, OSS package version, or deployment change.
 
 - Proposed changelog status correction ([PR #1308](https://github.com/BitterSecurity/Decepticon/pull/1308)): reconcile 16 entries with their already merged pull requests. This changes release records only; it does not release a package or change runtime behavior.
 
